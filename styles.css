@@ -13,18 +13,13 @@
 .brand-viewport{width:100%;overflow:hidden}
 .brand-track{--brand-visible:5;display:flex;gap:14px;transition:transform .5s ease;will-change:transform}
 .brand-logo{flex:0 0 calc((100% - 56px)/5);height:94px;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--cream);color:var(--brown);overflow:hidden}
-.brand-logo>span{font-size:clamp(12px,1.3vw,17px);line-height:1.04}
-.brand-logo--cat>span{font:italic 22px/1.02 var(--serif);text-transform:capitalize}
-.brand-logo--dose>span,.brand-logo--sushi>span,.brand-logo--tuscan>span{font-size:14px;letter-spacing:.14em;font-weight:700}
-.brand-logo--noy>span{font:italic 21px var(--serif);letter-spacing:-.04em}
-.brand-logo--atelier>span{font:italic 20px var(--serif);letter-spacing:.04em}
-.brand-logo--hotel>span{font:500 14px var(--sans);letter-spacing:.27em}
+.brand-logo img{display:block;width:100%;height:100%;object-fit:contain}
 .brand-controls{display:flex;align-items:center;justify-content:flex-end;margin-top:12px}
 .brand-arrows{display:flex;gap:7px}
 .brand-control{height:31px;min-width:34px;padding:0 10px;border:1px solid var(--line);border-radius:20px;background:transparent;color:var(--brown);font:12px var(--sans);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
 .brand-control:hover,.brand-control:focus-visible{background:var(--brown);border-color:var(--brown);color:var(--white)}
 .brand-control:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 @media(max-width:900px){.brand-track{--brand-visible:3}.brand-logo{flex-basis:calc((100% - 28px)/3)}}
-@media(max-width:650px){.brand-section{padding:44px 6%}.brand-section-inner{grid-template-columns:1fr;gap:20px}.brand-heading{padding-right:0}.brand-heading h2{font-size:34px}.brand-track{--brand-visible:2;gap:12px}.brand-logo{flex-basis:calc((100% - 12px)/2);height:82px}.brand-logo--cat>span,.brand-logo--noy>span{font-size:19px}.brand-logo--dose>span,.brand-logo--sushi>span,.brand-logo--tuscan>span{font-size:12px}.brand-logo--atelier>span{font-size:17px}.brand-controls{margin-top:10px}}
+@media(max-width:650px){.brand-section{padding:44px 6%}.brand-section-inner{grid-template-columns:1fr;gap:20px}.brand-heading{padding-right:0}.brand-heading h2{font-size:34px}.brand-track{--brand-visible:2;gap:12px}.brand-logo{flex-basis:calc((100% - 12px)/2);height:82px}.brand-controls{margin-top:10px}}
 @media(max-width:380px){.brand-track{gap:10px}.brand-logo{flex-basis:calc((100% - 10px)/2)}}
 @media(prefers-reduced-motion:reduce){.brand-track{transition:none}}
